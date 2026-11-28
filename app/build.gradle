@@ -8,6 +8,8 @@ plugins{
 }
 
 android {
+    compileSdk 37
+    compileSdkMinor 2
     def majorVersion = 4
     def minorVersion = 0
 
@@ -19,7 +21,6 @@ android {
     defaultConfig {
         applicationId = "se.barsk.park"
         minSdkVersion 26
-        compileSdkVersion 37
         targetSdkVersion 37
         versionCode 11
         versionName = "$majorVersion.$minorVersion"
