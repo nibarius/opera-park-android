@@ -10,7 +10,7 @@ plugins{
 android {
     compileSdk 37
     compileSdkMinor 2
-    def majorVersion = 4
+    def majorVersion = 5
     def minorVersion = 0
 
     testOptions.unitTests.includeAndroidResources = true
@@ -22,7 +22,7 @@ android {
         applicationId = "se.barsk.park"
         minSdkVersion 26
         targetSdkVersion 37
-        versionCode 11
+        versionCode 12
         versionName = "$majorVersion.$minorVersion"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         buildConfigField "boolean", "releaseBuild", "false"
